@@ -1,0 +1,25 @@
+# SpoilData
+An SpoilData Object consists of a list ageing information.
+
+##  Importing the package
+To properly use the Object you should import the package using the following import: <br />
+```import mods.spoiled.SpoilData;```
+
+## Constructing SpoilData
+To construct an SpoilData Object you need to insert the following parameters (spoilTime is in seconds) <br />
+```String uniqueID, IItemStack foodStack, IItemStack spoilStack, int spoilTime```<br /> 
+<br />
+An example would be the following: <br />
+`var BeefToRotten = new SpoilData("BeefToRotten", <minecraft:beef>, <minecraft:rotten_flesh>, 1200);` <br />
+Which would cause Beef to turn into Rotten Flesh after 1 minecraft day. (1200 seconds / 60 = 20 minutes) <br />
+
+## Registering
+To register the SpoilData object you can should import the ``ChangeSpoiling`` package using: <br />
+``import mods.spoiled.ChangeSpoiling;`` <br />
+<br />
+An example would be: <br />
+``ChangeSpoiling.addAgeing(BeefToRotten);`` (Which would register the example variable above) <br />
+<br />
+``ChangeSpoiling.replaceAgeing(BeefToRotten);`` (Which would replace the known SpoilData Object with the same UniqueID with the constructed one in the example above) <br />
+<br />
+``ChangeSpoiling.removeAgeing("BeefToRotten");`` (Which would remove the SpoilData known by the ID ``BeefToRotten``  from the example above) <br />
