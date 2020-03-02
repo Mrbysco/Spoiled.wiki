@@ -1,5 +1,5 @@
 # SpoilData
-An SpoilData Object consists of a list ageing information.
+An SpoilData Object consists of the spoiling data.
 
 ##  Importing the package
 To properly use the Object you should import the package using the following import: <br />
@@ -18,8 +18,8 @@ To register the SpoilData object you can should import the ``ChangeSpoiling`` pa
 ``import mods.spoiled.ChangeSpoiling;`` <br />
 <br />
 An example would be: <br />
-``ChangeSpoiling.addAgeing(BeefToRotten);`` (Which would register the example variable above) <br />
+``ChangeSpoiling.addSpoiling(BeefToRotten);`` (Which would register the example variable above) <br />
 <br />
-``ChangeSpoiling.replaceAgeing(BeefToRotten);`` (Which would replace the known SpoilData Object with the same UniqueID with the constructed one in the example above) <br />
+``ChangeSpoiling.replaceSpoiling(BeefToRotten);`` (Which would replace the known SpoilData Object with the same UniqueID with the constructed one in the example above) <br />
 <br />
-``ChangeSpoiling.removeAgeing("BeefToRotten");`` (Which would remove the SpoilData known by the ID ``BeefToRotten``  from the example above) <br />
+``ChangeSpoiling.removeSpoiling("BeefToRotten");`` (Which would remove the SpoilData known by the ID ``BeefToRotten``  from the example above) <br />
