@@ -10,7 +10,7 @@ To construct an SpoilData Object you need to insert the following parameters (sp
 ```String uniqueID, IItemStack foodStack, IItemStack spoilStack, int spoilTime```<br /> 
 <br />
 An example would be the following: <br />
-`var BeefToRotten = new SpoilData("BeefToRotten", <minecraft:beef>, <minecraft:rotten_flesh>, 1200);` <br />
+`var BeefToRotten = new SpoilData("BeefToRotten", <item:minecraft:beef>, <item:minecraft:rotten_flesh>, 1200);` <br />
 Which would cause Beef to turn into Rotten Flesh after 1 minecraft day. (1200 seconds / 60 = 20 minutes) <br />
 
 ## Registering
