@@ -20,6 +20,8 @@ To register the SpoilData object you can should import the ``ChangeSpoiling`` pa
 An example would be: <br />
 ``ChangeSpoiling.addSpoiling(BeefToRotten);`` (Which would register the example variable above) <br />
 <br />
+``ChangeSpoiling.addModSpoiling(modID, <item:minecraft:rotten_flesh>, 60);`` (Which would register spoiling to all food items from the mod with given modID) <br />
+<br />
 ``ChangeSpoiling.replaceSpoiling(BeefToRotten);`` (Which would replace the known SpoilData Object with the same UniqueID with the constructed one in the example above) <br />
 <br />
 ``ChangeSpoiling.removeSpoiling("BeefToRotten");`` (Which would remove the SpoilData known by the ID ``BeefToRotten``  from the example above) <br />
