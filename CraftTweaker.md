@@ -23,3 +23,6 @@ An example would be: <br />
 ``ChangeSpoiling.replaceSpoiling(BeefToRotten);`` (Which would replace the known SpoilData Object with the same UniqueID with the constructed one in the example above) <br />
 <br />
 ``ChangeSpoiling.removeSpoiling("BeefToRotten");`` (Which would remove the SpoilData known by the ID ``BeefToRotten``  from the example above) <br />
+
+## Example script
+An example script that makes dirt spoil into diamond blocks after 12 seconds can be found [Here](https://pastebin.com/Q9nTWw9P)
