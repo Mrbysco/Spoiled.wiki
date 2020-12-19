@@ -21,6 +21,7 @@ An example would be: <br />
 ``ChangeSpoiling.addSpoiling(BeefToRotten);`` (Which would register the example variable above) <br />
 <br />
 ``ChangeSpoiling.addModSpoiling(String modID, IItemStack spoilStack, int spoilTime);`` (Which would register spoiling to all food items from the mod with given modID) <br />
+``ChangeSpoiling.addModSpoiling("simplefarming", <item:minecraft:rotten_flesh>, 1200);`` (An example that will add spoiling to all food items from simplefarming) (turning them into rotten flesh when spoiled) <br />
 <br />
 ``ChangeSpoiling.replaceSpoiling(BeefToRotten);`` (Which would replace the known SpoilData Object with the same UniqueID with the constructed one in the example above) <br />
 <br />
