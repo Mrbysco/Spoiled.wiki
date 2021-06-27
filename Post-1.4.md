@@ -8,7 +8,7 @@ The syntax for adding spoiling would is the following: <br />
 An example would be: <br />
 ``spoiling.addSpoiling("dirt_to_diamond", <item:minecraft:dirt>, <item:minecraft:diamond_block>, 120)`` (Which would register the example variable above) <br /><br />
 The syntax for adding spoiling to every food item from a mod is the following:<br />
-``ChangeSpoiling.addModSpoiling(String mod_id, IItemStack spoilStack, int spoilTime);`` (Syntax) <br />
+``spoiling.addModSpoiling(String mod_id, IItemStack spoilStack, int spoilTime);`` (Syntax) <br />
 An example would be: <br />
 ``spoiling.addModSpoiling("simplefarming", <item:minecraft:rotten_flesh>, 120);`` (An example that will add spoiling to all food items from simplefarming) (turning them into rotten flesh when spoiled) <br />
 <br />
