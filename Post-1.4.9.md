@@ -15,6 +15,8 @@ An example would be: <br />
 ``spoilManager.addModSpoiling("simplefarming", <item:minecraft:rotten_flesh>, 120);`` (An example that will add spoiling to all food items from simplefarming) (turning them into rotten flesh when spoiled) <br />
 <br />
 There are multiple syntaxes for removing spoiling: <br />
+``spoilManager.removeRecipeByInput(IItemStack input);`` (1.16 only) (Which would remove the spoiling if the input contains the given IItemStack) <br />
+
 ``spoilManager.removeByName(String recipeName);`` (Which would remove the spoiling known by the recipeName) <br />
 ``spoilManager.removeByInput(IItemStack input);`` (Which would remove the spoiling if the input contains the given IItemStack) <br />
 ``spoilManager.remove(IIngredient output);`` (Which would remove the spoiling based on the output matching the IIngredient. If wanted)  <br />
