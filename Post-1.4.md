@@ -14,8 +14,8 @@ An example would be: <br />
 <br />
 There are multiple syntaxes for removing spoiling: <br />
 ``spoiling.removeByName(String recipeName);`` (Which would remove the spoiling known by the recipeName) <br />
-``spoiling.removeRecipeByInput(IItemStack input);`` (Which would remove the spoiling if the input contains the given IItemStack) <br />
-``spoiling.removeRecipe(IIngredient output);`` (Which would remove the spoiling based on the output matching the IIngredient. If wanted)  <br />
+``spoiling.removeByInput(IItemStack input);`` (Which would remove the spoiling if the input contains the given IItemStack) <br />
+``spoiling.remove(IIngredient output);`` (Which would remove the spoiling based on the output matching the IIngredient. If wanted)  <br />
 ``spoiling.removeAll();`` (Which would remove all spoiling)  <br />
 
 ## Example script
