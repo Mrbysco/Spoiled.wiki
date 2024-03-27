@@ -22,5 +22,8 @@ There are multiple syntaxes for removing spoiling: <br />
 ``spoilManager.remove(IIngredient output);`` (Which would remove the spoiling based on the output matching the IIngredient. If wanted)  <br />
 ``spoilManager.removeAll();`` (Which would remove all spoiling)  <br />
 
+## Remove item after spoilage
+If you want the item to disappear after spoiling you need to set the result stack to `<item:minecraft:air>`
+
 ## Example script
 An example script that makes dirt spoil into diamond blocks after 12 tries can be found [Here](https://gist.github.com/Mrbysco/c484df38b2a712b82dc67eaccb57aa8d)
