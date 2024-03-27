@@ -1,5 +1,6 @@
 <ul>
   <li>[[Home|Home]]</li>
+  <li>[[Spoil Rate and Spoil Time|Spoil-Rate-and-Spoil-Time]]</li>
   <li>[[CraftTweaker|CraftTweaker]]
   <ul>
     <li>[[Pre 1.4|pre-1.4]]</li>
